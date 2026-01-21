@@ -1,0 +1,112 @@
+.navbar{
+           background-color: burlywood;
+           padding: 16px 30px;
+           width: 100%;
+       }
+       .nav-container{
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+           width: 90%;
+       }
+       .logo{
+           color: white;
+           font-size: 32px;
+           font-weight: bold;
+       }
+       .nav-menu{
+           display: flex;
+           list-style: none;
+           gap: 40px;
+       }
+       .nav-link{
+           color: white;
+           text-decoration: none;
+           font-size: 20px;
+           font-weight: bold;
+       }
+       .nav-link:hover{
+           background-color: white;
+           color: black;
+           text-decoration: underline;
+           padding: 10px;
+           border-radius: 16px;
+       }
+       .signup-btn{
+           font-weight: bold;
+           font-size: 20px;
+           background-color: lightskyblue;
+           color: midnightblue;
+           border-radius: 40px;
+           padding: 12px 30px;
+       }
+       .signup-btn:hover{
+           background-color: blue;
+           color: plum;
+       }
+
+       main{
+           background-color: darkslategray;
+           padding: 30px;
+           border-radius: 10px;
+           margin: 20px auto;
+           max-width: 1000px;
+       }
+       h1{
+           color: white;
+           text-align: center;
+           font-size: 60px;
+           text-decoration: underline;
+       }
+       p{
+           font-size: 20px;
+           color: white;
+           border-radius: 10px;
+           border-block: 3px solid white;
+       }
+       h2{
+           color: white;
+           text-align: center;
+           font-size: 30px;
+           text-decoration: none;
+           border-bottom: 5px solid white;
+       }
+       .hero-image{
+           background-image: url("../college-website2/assets/images/women-3978565_1280.jpg");
+           height: 553px;
+           border-radius: 12px;
+           background-size: cover;
+           background-position: center;
+       }
+       .hero-text{
+           color: palegreen;
+           text-decoration: underline;
+           /*text-align: left;*/
+           font-weight: bold;
+           font-size: 35px;
+           position: relative;
+           top:50%;
+       }
+       .core-values{
+           font-size: 20px;
+           font-weight: bold;
+           color: blue;
+           background-color: white;
+           border-radius: 10px;
+           font-family: "MathJax_Caligraphic";
+       }
+       iframe{
+           width: 100%;
+           border-radius: 15px;
+       }
+       footer{
+           text-decoration: underline;
+       }
+       .youtube{
+           display: flex;
+           justify-content: center;
+           gap:20px;
+       }
+       .mine{
+
+       }
